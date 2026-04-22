@@ -1,0 +1,14 @@
+[
+  { "org": "Infosys", "name": "Software Engineering", "icon": "🏛️" },
+  { "org": "Infosys", "name": "Core Java Programming Revisited", "icon": "☕" },
+  { "org": "Infosys", "name": "Digital Electronics", "icon": "⚡" },
+  { "org": "Infosys", "name": "Data Structures and Algorithms", "icon": "🧠" },
+  { "org": "Boolean Infinity", "name": "Data Science for Beginners", "icon": "📊" },
+  { "org": "NASSCOM", "name": "Core Java Programming Revisited", "icon": "☕" },
+  { "org": "Accenture / NASSCOM", "name": "AI Fundamentals – Acquiring Data (Level 1)", "icon": "🤖" },
+  { "org": "MongoDB / SmartBridge", "name": "MongoDB Database Admin Path (Self-Managed)", "icon": "🍃" },
+  { "org": "MongoDB / SmartBridge", "name": "MongoDB Node.js Developer Path", "icon": "🟩" },
+  { "org": "MATLAB", "name": "Introduction to Symbolic Math with MATLAB", "icon": "📐" },
+  { "org": "MATLAB", "name": "MATLAB Onramp", "icon": "🔢" },
+  { "org": "Coursera", "name": "Enhance User Interface Design with Mood Boards in Miro", "icon": "🎨" }
+]

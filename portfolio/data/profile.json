@@ -1,0 +1,45 @@
+{
+  "name": "Shivani Mahadik",
+  "role": "CSE Student | Web Developer | Data Science Enthusiast",
+  "about": "Computer Engineering student at Rajarambapu Institute of Technology, Rajaramnagar, with a passion for building impactful tech solutions. I explore Full Stack Development, Data Science, AI-ML, and Cyber Security — always learning through hands-on projects and real-world challenges. Looking forward to my first professional work experience.",
+  "skills": [
+    { "name": "C Programming", "level": 80 },
+    { "name": "Python", "level": 78 },
+    { "name": "Web Development", "level": 82 },
+    { "name": "Data Structures & Algorithms", "level": 75 },
+    { "name": "Data Science", "level": 70 },
+    { "name": "Java", "level": 68 }
+  ],
+  "projects": [
+    {
+      "title": "CareerCompass",
+      "desc": "A personalized career and educational advisor web application that guides students toward the right career paths using intelligent recommendations.",
+      "tech": ["Web App", "AI", "Career"],
+      "link": "https://github.com/shivanimahadik16-design/CareerCompass"
+    },
+    {
+      "title": "Stock Trading App",
+      "desc": "A full-featured stock trading simulation application with real-time data visualization and portfolio management capabilities.",
+      "tech": ["Finance", "UI/UX", "Data"],
+      "link": "https://github.com/shivanimahadik16-design/Stock-trading-app"
+    },
+    {
+      "title": "TSP Greedy Approach",
+      "desc": "Visual animation of the Travelling Salesman Problem solved using a greedy algorithm, built with Python for educational purposes.",
+      "tech": ["Python", "Algorithms", "Animation"],
+      "link": "https://github.com/shivanimahadik16-design/TSP-Greedy_Approach-"
+    },
+    {
+      "title": "Virtual Herbal Garden",
+      "desc": "A digital platform for displaying medicinal plants virtually, making traditional herbal knowledge accessible to everyone.",
+      "tech": ["Web", "UI/UX", "Education"],
+      "link": "#"
+    },
+    {
+      "title": "Sustainable Energy Generation",
+      "desc": "Generating electricity from waste vegetables and fruits, reducing organic waste while producing sustainable energy. Won 1st Rank at college-level EEDP competition.",
+      "tech": ["IoT", "Sustainability", "Innovation"],
+      "link": "#"
+    }
+  ]
+}
